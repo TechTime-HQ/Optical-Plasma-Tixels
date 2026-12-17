@@ -4,7 +4,7 @@
 **Организация:** Независимая Open-Source R&D инициатива, TechTime  
 **Дата:** Декабрь 2026  
 **Лицензия:** CC-BY 4.0 / CERN-OHL-P v2  
-**Репозиторий:** https://github.com  
+**Репозиторий:** https://github.com/TechTime-HQ/Optical-Plasma-Tixels  
 
 ---
 
