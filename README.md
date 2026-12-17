@@ -26,7 +26,7 @@ We propose shifting the paradigm from heavy static magnetic confinement to **sub
 Rather than discretizing space into static Eulerian grids or tracking isolated point particles (which suffer from tunneling and aliasing at high velocities), we represent plasma filaments, particle beams, and magnetic boundaries as continuous spatio-temporal swept-volume segments (**Tixels**).
 
 ### 2.1 Deterministic Drift Vector
-Each Tixel is defined by a leading edge $\mathbf{p}_{\text{lead}}$ and a trailing edge $\mathbf{p}_{\text{trail}}$ propagating along the local drift velocity vector $\mathbf{v}_0$ (driven by $\mathbf{E} \times \mathbf{B}$ drift and pressure gradients $\nabla P$):
+Each Tixel is defined by a leading edge $$\mathbf{p}_{\text{lead}}$$ and a trailing edge $$\mathbf{p}_{\text{trail}}$$ propagating along the local drift velocity vector $\mathbf{v}_0$ (driven by $\mathbf{E} \times \mathbf{B}$ drift and pressure gradients $\nabla P$):
 
 $$\mathbf{p}_{\text{lead}}(t) = \mathbf{p}_0 + \mathbf{v}_0 \cdot t$$
 
