@@ -4,7 +4,7 @@
 **Affiliation:** Independent Open-Source R&D Initiative, TechTime  
 **Date:** December 2026  
 **License:** CC-BY 4.0 / CERN-OHL-P v2 (Hardware Architecture)  
-**Repository:** https://github.com  
+**Repository:** [https://github.com](https://github.com/TechTime-HQ/Optical-Plasma-Tixels/tree/main)  
 
 ---
 
@@ -26,8 +26,9 @@ We propose shifting the paradigm from heavy static magnetic confinement to **sub
 Rather than discretizing space into static Eulerian grids or tracking isolated point particles (which suffer from tunneling and aliasing at high velocities), we represent plasma filaments, particle beams, and magnetic boundaries as continuous spatio-temporal swept-volume segments (**Tixels**).
 
 ### 2.1 Deterministic Drift Vector
-Each Tixel is defined by a leading edge $\vec{p}_{\text{lead}}$ and a trailing edge $\vec{p}_{\text{trail}}$ propagating along the local drift velocity vector $\vec{v}_0$ (driven by $\vec{E} \times \vec{B}$ drift and pressure gradients $\nabla P$):
-$$\vec{p}_{\text{lead}}(t) = \vec{p}_0 + \vec{v}_0 \cdot t$$
+Each Tixel is defined by a leading edge $\mathbf{p}_{\text{lead}}$ and a trailing edge $\mathbf{p}_{\text{trail}}$ propagating along the local drift velocity vector $\mathbf{v}_0$ (driven by $\mathbf{E} \times \mathbf{B}$ drift and pressure gradients $\nabla P$):
+
+$$\mathbf{p}_{\text{lead}}(t) = \mathbf{p}_0 + \mathbf{v}_0 \cdot t$$
 
 ### 2.2 Entropic Broadening & Uncertainty Cone
 In real high-temperature plasma, thermal noise and cross-field collisions cause trajectory dispersion. In the worst-case turbulent regime governed by Bohm diffusion:
