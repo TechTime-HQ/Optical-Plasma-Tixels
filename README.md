@@ -9,7 +9,7 @@
 ---
 
 ## Abstract
-Active stabilization of high-$\beta$ magnetically confined plasma is currently bottlenecked by the latency of digital control loops ($\text{ADC} \rightarrow \text{FPGA/GPU} \rightarrow \text{DAC}$), which typically operate in the $10\text{–}100\,\mu\text{s}$ range. We propose a fully analog, end-to-end photonic control architecture that eliminates intermediate digitization. By mapping plasma density and magnetic field gradients onto continuous spatio-temporal swept vectors (**Tixels**) processed via passive wave interference in a photonic integrated circuit (**TETRA AI ASIC Optics**), the system predicts magnetohydrodynamic (MHD) instabilities thousands of nanoseconds ahead and directly triggers low-inductance internal trimming coils via optically gated SiC/GaN switches. Total closed-loop latency is reduced to $30\text{–}80\text{ ns}$—representing a $200\times\text{ to }1000\times$ speedup over state-of-the-art digital controllers—enabling stable confinement of high-temperature plasma ($T_i \sim 100\text{ MK}$) at significantly reduced baseline magnetic fields ($B \sim 1\text{–}3\text{ T}$).
+Active stabilization of high $\beta$ magnetically confined plasma is currently bottlenecked by the latency of digital control loops ($\text{ADC} \rightarrow \text{FPGA/GPU} \rightarrow \text{DAC}$), which typically operate in the $10\text{–}100\,\mu\text{s}$ range. We propose a fully analog, end-to-end photonic control architecture that eliminates intermediate digitization. By mapping plasma density and magnetic field gradients onto continuous spatio-temporal swept vectors (**Tixels**) processed via passive wave interference in a photonic integrated circuit (**TETRA AI ASIC Optics**), the system predicts magnetohydrodynamic (MHD) instabilities thousands of nanoseconds ahead and directly triggers low-inductance internal trimming coils via optically gated SiC/GaN switches. Total closed-loop latency is reduced to $30\text{–}80\text{ ns}$—representing a $200\times\text{ to }1000\times$ speedup over state-of-the-art digital controllers—enabling stable confinement of high-temperature plasma ($T_i \sim 100\text{ MK}$) at significantly reduced baseline magnetic fields ($B \sim 1\text{–}3\text{ T}$).
 
 ---
 
@@ -25,8 +25,12 @@ We propose shifting the paradigm from heavy static magnetic confinement to **sub
 ## 2. Mathematical Framework: Probabilistic Spatio-Temporal Tixels
 Rather than discretizing space into static Eulerian grids or tracking isolated point particles (which suffer from tunneling and aliasing at high velocities), we represent plasma filaments, particle beams, and magnetic boundaries as continuous spatio-temporal swept-volume segments (**Tixels**).
 
-### 2.1 Deterministic Drift Vector
-Each Tixel is defined by a leading edge $$\mathbf{p}_{\text{lead}}$$ and a trailing edge $$\mathbf{p}_{\text{trail}}$$ propagating along the local drift velocity vector $\mathbf{v}_0$ (driven by $\mathbf{E} \times \mathbf{B}$ drift and pressure gradients $\nabla P$):
+### 2.1 Deterministic Drift Vector 
+
+Each Tixel is defined by a leading edge 
+$\mathbf{p}_{\text{lead}}$
+
+and a trailing edge $\mathbf{p}_{\text{trail}}$ propagating along the local drift velocity vector $f{v}_0$ (driven by $\mathbf{E} \times \mathbf{B}$ drift and pressure gradients $\nabla P$):
 
 $$\mathbf{p}_{\text{lead}}(t) = \mathbf{p}_0 + \mathbf{v}_0 \cdot t$$
 
